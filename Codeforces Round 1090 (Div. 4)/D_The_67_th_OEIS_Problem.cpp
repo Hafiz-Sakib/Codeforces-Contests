@@ -139,15 +139,15 @@ void Boom()
     cout << primes[0];
     for (int i = 1; i < n; i++)
     {
-        cout << " " << primes[i - 1] * primes[i];
+        cout << " " << (ll)primes[i - 1] * primes[i];
     }
-    cout << "\n";
+    cout << endl;
 }
 
 int main()
 {
     Boost;
-
+    Sieve(1e7 + 100000);
     int t = 1;
     cin >> t;
     while (t--)
